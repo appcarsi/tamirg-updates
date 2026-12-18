@@ -1,0 +1,11 @@
+{
+  "version": "1.1.4",
+  "mac": {
+    "datei": "TamirG-1.1.4.dmg",
+    "sha256": "dae0e5858a3212565fbea70616cea2608fdb59a47eb1125349ec3c9754ff429b"
+  },
+  "windows": {
+    "datei": "TamirG-Setup-1.1.4.exe",
+    "sha256": "313437076bbe1b976f2e048e34f662350766caed4378d8e6f116d9c06f2d6147"
+  }
+}
